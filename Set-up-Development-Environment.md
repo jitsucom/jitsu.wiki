@@ -4,7 +4,7 @@
 
 - [Download and install Go](https://golang.org/dl/)
 - Setup $GOPATH as /path_to_dir_where_all_projects_will_be 
-(e.g. */Users/sburykin/Projects/go*). This dir will be include following structure:
+(e.g. */Users/sburykin/Projects/go*). This dir will include following structure:
 src/github.com/"company_name"/"project_name".
 - Add go bin to $PATH
 - Download and add to PATH [mail/easyjson lib](https://github.com/mailru/easyjson).
