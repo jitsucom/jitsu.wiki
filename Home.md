@@ -8,4 +8,4 @@ This wiki is created primarily for EventNative developers, you you're looking fo
 ## How to contribute
 
 * If you found a bug in EventNative, you can always file it in our [issue tracker](https://github.com/ksensehq/eventnative/issues)
-* For any questions and suggestions, you can contact us at [endev@ksense.io](mailto:endev@eventnative.org)
+* For any questions and suggestions, you can contact us at [endev@eventnative.org](mailto:endev@eventnative.org)
