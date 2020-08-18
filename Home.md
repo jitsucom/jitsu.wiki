@@ -3,7 +3,7 @@
 This wiki is created primarily for EventNative developers, you you're looking for our documentation you can find it [here](https://docs.eventnative.dev/). The wiki describes our contribution process, roadmap and internal architecture documentation. Please see the following sections:
 
 * [[Set up Development environment]]
-* [[CircleCI Tests & Docker releases Pipelines]]
+* [[CircleCI and Docker Releases]]
 * [Roadmap](https://github.com/ksensehq/eventnative/issues)
 * [[JS Tracker Release and testing process]]
 
