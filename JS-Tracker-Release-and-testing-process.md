@@ -31,11 +31,11 @@ We use rollup.js to make both ESM and CJS modules, package.json publishes them b
   });
   eventN.track('pageview');
 ```
-* Open `npm devserver` console and check that event JSON made it to localhost. Also, make sure that console doesn't include any errors
+* Open `npm dev` console and check that event JSON made it to localhost. Also, make sure that console doesn't include any errors
 * (coming soon) Do the same steps but with EJS import `import eventN from '@ksense/eventnative`
 
 ## Testing prebuild browser packages
 
 * Open [EventNative demo page](http://track-demo.ksense.co.s3-website-us-east-1.amazonaws.com/)
 * Make sure that `npm run devserver` is live
-* Test different scenarios. For segment use tDIdbZuZy4wcASeWFLGUbYZu1Cozx22M as a key. For GA: UA-139969969-2
+* Test different scenarios. For segment use `tDIdbZuZy4wcASeWFLGUbYZu1Cozx22M` as a key. For GA: `UA-139969969-2`
