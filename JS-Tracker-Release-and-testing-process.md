@@ -13,9 +13,10 @@ We use rollup.js to make both ESM and CJS modules, package.json publishes them b
 ## Steps
 
 * Bump a version in package json (e.g. 1.0.2 → 1.0.3 — further referenced as {VERISON})
-* Run  `npm i && npm run build && npm publish --dry-run` to make sure the build works
+* Run `npm i && npm run build && npm publish --dry-run` to make sure the build works
 * Run `npm link` to publish package locally
 * Run `npm run devserver` and keep the tab open
+* Run `npm i && npm run build && npm publish` after tests
 
 ## Testing npm integration
 
