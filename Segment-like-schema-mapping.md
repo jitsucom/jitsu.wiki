@@ -2,7 +2,7 @@
 
 ```    
 data_layout:
-  mapping:
+  mappings:
     - src: /src_payload/name
       dst: /name
     - src: /src_payload/obj/context/page/title
