@@ -4,12 +4,12 @@
 
 - Backend tests
 
-## On every **master** push CircleCI runs
+## On every master push CircleCI runs
 - Backend tests
 - Building Docker image
 - Pushing Docker image:latest to [DockerHub](https://hub.docker.com/repository/docker/ksense/eventnative)
 
-## On every **beta** push CircleCI runs
+## On every beta push CircleCI runs
 - Backend tests
 - Building Docker image
 - Pushing Docker image:beta to [DockerHub](https://hub.docker.com/repository/docker/ksense/eventnative)
