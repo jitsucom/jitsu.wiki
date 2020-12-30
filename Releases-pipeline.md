@@ -25,4 +25,4 @@ Once a hotfix branch has been created from **master** and the hotfix implementat
 
 ## Releases
 Production releases are created from **master** with [semver](https://semver.org/) periodically or on every hotfix.
-Beta releases are created from **beta** with versions: `XX.YY-betaN` where XX - a major version, YY - a next minor version (incremented latest minor version from master), N - patch version.
+Beta releases are created from **beta** with versions: `XX.YY-betaN` where XX - major version, YY - next minor version (incremented latest minor version from master), N - patch version.
