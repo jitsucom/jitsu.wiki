@@ -3,6 +3,7 @@
 ```    
 data_layout:
   mappings:
+    keep_unmapped: true #Use true if you would like to have Segment like DB schema + all other fields. Use false for having only Segment data.
     fields:
       - src: /src_payload/name
         dst: /name
