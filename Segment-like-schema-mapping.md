@@ -28,7 +28,7 @@ data_layout:
       - src: /src_payload/obj/context/page/search
         dst: /context_page_search
       - src: /src_payload/obj/timestamp
-        dst: timestamp
+        dst: /timestamp
         type: timestamp
       - src: /source_ip
         dst: /context_ip
