@@ -1,4 +1,4 @@
-**EventNative** schema mapping configuration for applying Segment like DB schema:
+**EventNative** schema mapping configuration for applying Segment like DB schema to events that are captured from Segment pixel calls:
 
 ```    
 data_layout:
