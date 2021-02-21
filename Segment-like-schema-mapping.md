@@ -1,6 +1,6 @@
 ## EventNative YAML configuration for applying Segment like DB schema to events
-- [From Segment pixel calls](https://github.com/jitsucom/eventnative/wiki/Segment-like-schema-mapping/_edit#from-segment-pixel-calls)
-- [From EventNative pixel calls](https://github.com/jitsucom/eventnative/wiki/Segment-like-schema-mapping/_edit#from-eventnative-pixel-calls)
+- [From Segment pixel calls](#from-segment-pixel-calls)
+- [From EventNative pixel calls](#from-eventnative-pixel-calls)
 
 ### From Segment pixel calls
 
