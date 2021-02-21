@@ -1,4 +1,8 @@
-**EventNative** YAML configuration for applying Segment like DB schema to events that are captured from Segment pixel calls:
+## EventNative YAML configuration for applying Segment like DB schema to events
+- [From Segment pixel calls](https://github.com/jitsucom/eventnative/wiki/Segment-like-schema-mapping/_edit#from-segment-pixel-calls)
+- [From EventNative pixel calls](https://github.com/jitsucom/eventnative/wiki/Segment-like-schema-mapping/_edit#from-eventnative-pixel-calls)
+
+### From Segment pixel calls
 
 ```    
 server:
@@ -77,5 +81,68 @@ destinations:
             action: move
           - src: /src_payload/obj/traits/email
             dst: /email
+            action: move
+```
+
+### From EventNative pixel calls
+
+```    
+server:
+  ...
+
+destinations:
+  destination_to_write_segment_data:
+    type: ...
+    ...
+    data_layout:
+      table_name_template: ...
+      mappings:
+        keep_unmapped: true #Use true if you would like to have Segment like DB schema + all other fields. Use false for having only Segment data.
+        fields:
+          - src: /eventn_ctx/utm/campaign
+            dst: /context_campaign_source
+            action: move
+          - src: /app
+            dst: /app
+            action: move
+          - src: /source_ip
+            dst: /context_ip
+            action: move
+          - src: /eventn_ctx/url
+            dst: /url
+            action: move
+          - src: /eventn_ctx/user/internal_id
+            dst: /user_id
+            action: move
+          - src: /eventn_ctx/user_agent
+            dst: /context_user_agent
+            action: move
+          - src: /eventn_ctx/utc_time
+            dst: /sent_at
+            action: move
+            type: timestamp
+          - src: /eventn_ctx/user_language
+            dst: /context_locale
+            action: move
+          - src: /eventn_ctx/doc_path
+            dst: /path
+            action: move
+          - src: /eventn_ctx/page_title
+            dst: /title
+            action: move
+          - src: /eventn_ctx/user/anonymous_id
+            dst: /anonymous_id
+            action: move
+          - src: /eventn_ctx/referer
+            dst: /referrer
+            action: move
+          - src: /eventn_ctx/user/email
+            dst: /email
+            action: move
+          - src: /eventn_ctx/doc_search
+            dst: /search
+            action: move
+          - src: /eventn_ctx/utm/source
+            dst: /context_utm_source
             action: move
 ```
