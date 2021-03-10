@@ -1,1 +1,1 @@
-Segment like configuration is described in [our documentation](https://docs.eventnative.org/tips-and-tricks/segment-compatibility).
+Segment like configuration is described in [our documentation](https://jitsu.com/docs/other-features/segment-compatibility).
